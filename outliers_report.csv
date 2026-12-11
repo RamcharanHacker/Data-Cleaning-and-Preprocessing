@@ -1,0 +1,720 @@
+show_id,title,release_year,outlier_column
+s8,Sankofa,1993,release_year
+s23,Avvai Shanmughi,1996,release_year
+s25,Jeans,1998,release_year
+s27,Minsara Kanavu,1997,release_year
+s42,Jaws,1975,release_year
+s43,Jaws 2,1978,release_year
+s44,Jaws 3,1983,release_year
+s45,Jaws: The Revenge,1987,release_year
+s49,Training Day,2001,release_year
+s52,InuYasha the Movie 2: The Castle Beyond the Looking Glass,2002,release_year
+s53,InuYasha the Movie 3: Swords of an Honorable Ruler,2003,release_year
+s55,InuYasha the Movie: Affections Touching Across Time,2001,release_year
+s68,Saved by the Bell,1994,release_year
+s115,Anjaam,1994,release_year
+s123,In the Cut,2003,release_year
+s132,Blade Runner: The Final Cut,1982,release_year
+s135,Clear and Present Danger,1994,release_year
+s136,Cliffhanger,1993,release_year
+s137,Cold Mountain,2003,release_year
+s138,Crocodile Dundee in Los Angeles,2001,release_year
+s140,Do the Right Thing,1989,release_year
+s145,House Party,1990,release_year
+s146,House Party 2,1991,release_year
+s147,House Party 3,1994,release_year
+s150,I Got the Hook Up,1998,release_year
+s151,In Too Deep,1999,release_year
+s156,Labyrinth,1986,release_year
+s159,Love Don't Cost a Thing,2003,release_year
+s161,Major Dad,1992,release_year
+s162,Mars Attacks!,1996,release_year
+s164,My Boss's Daughter,2003,release_year
+s165,Mystery Men,1999,release_year
+s167,Once Upon a Time in America,1984,release_year
+s169,Osmosis Jones,2001,release_year
+s171,Rhyme & Reason,1997,release_year
+s173,School of Rock,2003,release_year
+s175,Tears of the Sun,2003,release_year
+s176,The Blue Lagoon,1980,release_year
+s177,The Golden Child,1986,release_year
+s178,The Guns of Navarone,1961,release_year
+s180,The Nutty Professor,1996,release_year
+s181,The Nutty Professor II: The Klumps,2000,release_year
+s184,In the Line of Fire,1993,release_year
+s195,Deadly Sins,2002,release_year
+s202,Kucch To Hai,2003,release_year
+s206,Kyo Kii... Main Jhuth Nahin Bolta,2001,release_year
+s254,Bombay,1995,release_year
+s268,The Piano,1993,release_year
+s304,Esperando la carroza,1985,release_year
+s306,Tango Feroz,1993,release_year
+s315,Heavy,1995,release_year
+s326,Beethoven,1992,release_year
+s327,Beethoven's 2nd,1993,release_year
+s330,Catch Me If You Can,2002,release_year
+s333,Deep Blue Sea,1999,release_year
+s334,Ferris Bueller's Day Off,1986,release_year
+s342,Magnolia,1999,release_year
+s343,Major Payne,1995,release_year
+s344,My Girl,1991,release_year
+s345,My Girl 2,1994,release_year
+s350,Seabiscuit,2003,release_year
+s351,Space Cowboys,2000,release_year
+s355,The Last Boy Scout,1991,release_year
+s359,The Net,1995,release_year
+s360,The Original Kings of Comedy,2000,release_year
+s444,La ley de Herodes,1999,release_year
+s455,Cheech & Chong's Still Smokin,1983,release_year
+s530,Return of the Prodigal Son,1976,release_year
+s543,Ujala,1959,release_year
+s560,Air Force One,1997,release_year
+s562,Austin Powers in Goldmember,2002,release_year
+s563,Austin Powers: International Man of Mystery,1997,release_year
+s564,Austin Powers: The Spy Who Shagged Me,1999,release_year
+s565,Boogie Nights,1997,release_year
+s567,Charlie's Angels,2000,release_year
+s568,Congo,1995,release_year
+s569,Dennis the Menace,1993,release_year
+s580,Midnight Run,1988,release_year
+s582,Mortal Kombat,1995,release_year
+s585,Not Another Teen Movie,2001,release_year
+s587,Pet Sematary 2,1992,release_year
+s594,Snow Day,2000,release_year
+s596,Stuart Little,1999,release_year
+s601,The Game,1997,release_year
+s602,The Karate Kid,1984,release_year
+s603,The Karate Kid Part II,1986,release_year
+s604,The Karate Kid Part III,1989,release_year
+s605,The Life of David Gale,2003,release_year
+s606,The Long Riders,1980,release_year
+s609,The Sum of All Fears,2002,release_year
+s611,Underworld,2003,release_year
+s615,What Dreams May Come,1998,release_year
+s616,Why Do Fools Fall in Love,1998,release_year
+s652,Osuofia in London,2003,release_year
+s658,The Mole,2001,release_year
+s671,Mobile Suit Gundam II: Soldiers of Sorrow,1981,release_year
+s672,Mobile Suit Gundam III: Encounters in Space,1982,release_year
+s673,Mobile Suit Gundam: Char's Counterattack,1988,release_year
+s690,Mobile Suit Gundam I,1981,release_year
+s717,FTA,1972,release_year
+s777,American Outlaws,2001,release_year
+s780,Battlefield Earth,2000,release_year
+s783,Bliss,1997,release_year
+s788,Cradle 2 the Grave,2003,release_year
+s789,Domestic Disturbance,2001,release_year
+s794,Fools Rush In,1997,release_year
+s798,I Am Sam,2001,release_year
+s799,Love Jones,1997,release_year
+s811,Streets of Fire,1984,release_year
+s813,Swordfish,2001,release_year
+s814,The Adventures of Sonic the Hedgehog,1993,release_year
+s815,The Four Seasons,1981,release_year
+s819,The Mirror Has Two Faces,1996,release_year
+s820,The Outlaw Josey Wales,1976,release_year
+s868,The Last Days,1998,release_year
+s869,The Magic School Bus,1997,release_year
+s907,Have You Ever Seen Fireflies? - Theatre Play,1999,release_year
+s929,Best of the Best,1989,release_year
+s943,Mystic River,2003,release_year
+s947,Stargate,1994,release_year
+s952,The Sweetest Thing,2002,release_year
+s953,The Whole Nine Yards,2000,release_year
+s956,Under Siege,1992,release_year
+s996,Vizontele,2001,release_year
+s1016,American Me,1992,release_year
+s1020,Lagaan,2001,release_year
+s1052,Sonic X,2003,release_year
+s1056,Zoot Suit,1981,release_year
+s1122,Legally Blonde,2001,release_year
+s1125,Maximum Risk,1996,release_year
+s1127,My Fair Lady,1964,release_year
+s1139,The Pianist,2002,release_year
+s1141,Universal Soldier: The Return,1999,release_year
+s1161,Croupier,1998,release_year
+s1252,Dances with Wolves,1990,release_year
+s1255,Rain Man,1988,release_year
+s1306,Awara Paagal Deewana,2002,release_year
+s1332,Five Came Back: The Reference Films,1945,release_year
+s1354,Beverly Hills Ninja,1997,release_year
+s1427,Gangaajal,2003,release_year
+s1442,Hello Brother,1999,release_year
+s1451,Eddie Murphy: Raw,1987,release_year
+s1454,Good Burger,1997,release_year
+s1462,Mystic Pizza,1988,release_year
+s1470,What's Eating Gilbert Grape,1993,release_year
+s1622,Quigley Down Under,1990,release_year
+s1640,Heartbreak High,1999,release_year
+s1700,White Christmas,1954,release_year
+s1720,We Are All For The Fatherland,1979,release_year
+s1751,Dawson's Creek,2002,release_year
+s1762,Little Monsters,1989,release_year
+s1769,The Next Karate Kid,1994,release_year
+s1818,Beirut Oh Beirut,1975,release_year
+s1823,Out of Life,1991,release_year
+s1826,The Kite,2003,release_year
+s1827,The Little Wars,1982,release_year
+s1830,West Beirut,1999,release_year
+s1832,Whispers,1980,release_year
+s1862,Dil,1990,release_year
+s1863,Disco Dancer,1982,release_year
+s1867,The Legend of Bhagat Singh,2002,release_year
+s1923,The Parkers,2003,release_year
+s1938,Amandla! A Revolution in Four Part Harmony,2002,release_year
+s1942,Ishq Vishk,2003,release_year
+s1945,Mann,1999,release_year
+s2002,Raising Victor Vargas,2002,release_year
+s2070,H,2002,release_year
+s2074,"Sister, Sister",1998,release_year
+s2075,Soldier,1998,release_year
+s2091,Edge of Seventeen,1998,release_year
+s2174,Moesha,2000,release_year
+s2302,Supermarket Sweep,1993,release_year
+s2312,Double Jeopardy,1999,release_year
+s2318,Total Recall,1990,release_year
+s2355,Destiny,1997,release_year
+s2362,The Emigrant,1994,release_year
+s2366,Alexandria ... Why?,1979,release_year
+s2367,Alexandria: Again and Forever,1989,release_year
+s2368,An Egyptian Story,1982,release_year
+s2369,Cairo Station,1958,release_year
+s2370,Dark Waters,1956,release_year
+s2374,Saladin,1963,release_year
+s2376,The Blazing Sun,1954,release_year
+s2377,The Land,1970,release_year
+s2400,ONE PIECE,2002,release_year
+s2445,Cardcaptor Sakura,1999,release_year
+s2461,The Other,1999,release_year
+s2483,Bye Bye London,1981,release_year
+s2484,Fifty Year Old Teenager,1996,release_year
+s2485,Lock Your Girls In,1982,release_year
+s2488,No Longer kids,1979,release_year
+s2489,Raya and Sakina,1984,release_year
+s2490,Sayed the Servant,1985,release_year
+s2491,The Married Couples,1981,release_year
+s2492,The School of Mischief,1973,release_year
+s2493,The Witness Who Didn't See Anything,1976,release_year
+s2546,Andaz Apna Apna,1994,release_year
+s2597,What a Girl Wants,2003,release_year
+s2716,Agneepath,1990,release_year
+s2722,Duniya,1984,release_year
+s2723,Duplicate,1998,release_year
+s2724,Friendship,1980,release_year
+s2726,Gumrah,1993,release_year
+s2732,Kabhi Khushi Kabhie Gham,2001,release_year
+s2733,Kal Ho Naa Ho,2003,release_year
+s2735,Kuch Kuch Hota Hai,1998,release_year
+s2739,Muqaddar ka Faisla,1987,release_year
+s2741,Saint Seiya,1986,release_year
+s2958,Hum Aapke Hain Koun,1994,release_year
+s2970,Together For Eternity,1999,release_year
+s3063,Jimmy Neutron: Boy Genius,2001,release_year
+s3132,Dil Chahta Hai,2001,release_year
+s3264,At the Dolphin Bay,2003,release_year
+s3277,My MVP Valentine,2002,release_year
+s3285,Westside Story,2003,release_year
+s3473,Rugrats in Paris: The Movie,2000,release_year
+s3476,The Rugrats Movie,1998,release_year
+s3721,EVANGELION: DEATH (TRUE)²,1998,release_year
+s3725,Neon Genesis Evangelion,1995,release_year
+s3729,The End of Evangelion,1997,release_year
+s3911,Bollywood Calling,2001,release_year
+s3914,Hazaaron Khwaishein Aisi,2003,release_year
+s3915,Jhankaar Beats,2003,release_year
+s3916,Mumbai Matinee,2003,release_year
+s4093,Kevin James: Sweat the Small Stuff,2001,release_year
+s4109,Sur: The Melody of Life,2002,release_year
+s4190,Lavender,2002,release_year
+s4212,Nang Nak,1999,release_year
+s4218,Monty Python and the Holy Grail,1975,release_year
+s4230,Bill Hicks: One Night Stand,1991,release_year
+s4232,Bill Hicks: Relentless,1992,release_year
+s4233,Bill Hicks: Revelations,1993,release_year
+s4234,Bill Hicks: Sane Man,1989,release_year
+s4238,Sam Kinison: Breaking the Rules,1987,release_year
+s4239,Sam Kinison: Family Entertainment Hour,1991,release_year
+s4240,Sam Kinison: Live in Vegas,1991,release_year
+s4245,Tim Allen: Men Are Pigs,1990,release_year
+s4246,Tim Allen: ReWires America,1991,release_year
+s4251,Pioneers: First Women Filmmakers*,1925,release_year
+s4414,Kopitiam,2003,release_year
+s4546,Monty Python: Before the Flying Circus,2000,release_year
+s4547,Monty Python: Live at Aspen,1998,release_year
+s4548,Monty Python: Live at The Hollywood Bowl,1982,release_year
+s4551,Monty Python's Fliegender Zirkus,1972,release_year
+s4552,Monty Python's Flying Circus,1974,release_year
+s4553,Monty Python's Life of Brian,1979,release_year
+s4555,Parrot Sketch Not Included: Twenty Years of Monty Python,1989,release_year
+s4687,One Last Shot,1998,release_year
+s4724,Fiza,2000,release_year
+s4793,Chalte Chalte,2003,release_year
+s4862,Lupin the 3rd: The Castle of Cagliostro: Special Edition,1979,release_year
+s4947,Star Trek: The Next Generation,1993,release_year
+s4957,Phir Bhi Dil Hai Hindustani,2000,release_year
+s5008,Dil Se,1998,release_year
+s5057,Jerry Seinfeld: I'm Telling You for the Last Time,1998,release_year
+s5080,Alibaba Aur 40 Chor,1980,release_year
+s5081,Pyar Ke Do Pal,1986,release_year
+s5096,Fullmetal Alchemist,2003,release_year
+s5099,Pokémon: Indigo League,2000,release_year
+s5131,Jaal,1986,release_year
+s5132,Shikari,1991,release_year
+s5180,Jerry Seinfeld: Comedian,2002,release_year
+s5187,Bandie,1978,release_year
+s5221,Singapore,1960,release_year
+s5246,Star Trek: Voyager,2000,release_year
+s5291,Aakhri Adaalat,1988,release_year
+s5296,Chadi Jawani Budhe Nu,1976,release_year
+s5297,Ek Jaan Hain Hum,1983,release_year
+s5300,High Risk,1988,release_year
+s5301,Khoon Khoon,1973,release_year
+s5304,Manoranjan,1974,release_year
+s5305,Mujrim,1989,release_year
+s5310,Sohni Mahiwal,1984,release_year
+s5392,Amrapali,1966,release_year
+s5397,Lal Patthar,1971,release_year
+s5401,Professor,1962,release_year
+s5409,Yaar Gaddar,1994,release_year
+s5448,Aashik Awara,1993,release_year
+s5456,Maya Memsaab,1993,release_year
+s5461,Oh Darling Yeh Hai India,1995,release_year
+s5462,Prince,1969,release_year
+s5463,Qila,1998,release_year
+s5482,Chamatkar,1992,release_year
+s5483,Kabhi Haan Kabhi Naa,1994,release_year
+s5486,Ram Jaane,1995,release_year
+s5500,Chaahat,1996,release_year
+s5501,English Babu Desi Mem,1996,release_year
+s5546,Elaan,1971,release_year
+s5550,Salaakhen,1975,release_year
+s5571,Howards End,1992,release_year
+s5572,Asoka,2001,release_year
+s5575,One 2 Ka 4,2001,release_year
+s5613,Hitler - A Career,1977,release_year
+s5651,Star Trek: Deep Space Nine,1999,release_year
+s5673,InuYasha,2001,release_year
+s5705,Richard Pryor: Live in Concert,1979,release_year
+s5812,Behind Enemy Lines,2001,release_year
+s5822,Children of God,1994,release_year
+s5909,Danger Mouse: Classic Collection,1992,release_year
+s5924,Goosebumps,1998,release_year
+s5943,A Stoning in Fulham County,1988,release_year
+s5944,Adam: His Song Continues,1986,release_year
+s5945,Hard Lessons,1986,release_year
+s5946,In Defense of a Married Man,1990,release_year
+s5947,Quiet Victory: The Charlie Wedemeyer Story,1988,release_year
+s5948,Strange Voices,1987,release_year
+s5949,The Ryan White Story,1989,release_year
+s5950,Too Young the Hero,1988,release_year
+s5951,Triumph of the Heart,1991,release_year
+s5952,Unspeakable Acts,1990,release_year
+s5953,Victim of Beauty,1991,release_year
+s5954,Joseph: King of Dreams,2000,release_year
+s5961,187,1997,release_year
+s6007,28 Days,2000,release_year
+s6008,3 Deewarein,2003,release_year
+s6014,300 Miles to Heaven,1989,release_year
+s6031,A Bridge Too Far,1977,release_year
+s6032,A Clockwork Orange,1971,release_year
+s6033,A Dangerous Woman,1993,release_year
+s6050,A Night at the Roxbury,1998,release_year
+s6061,A Thin Line Between Love & Hate,1996,release_year
+s6063,A Walk to Remember,2002,release_year
+s6082,About a Boy,2002,release_year
+s6112,Alice Doesn't Live Here Anymore,1974,release_year
+s6117,All Dogs Go to Heaven,1989,release_year
+s6124,Along Came a Spider,2001,release_year
+s6131,Amar Akbar Anthony,1977,release_year
+s6136,American Beauty,1999,release_year
+s6144,American History X,1998,release_year
+s6148,American Psycho,2000,release_year
+s6152,An American Tail,1986,release_year
+s6153,An American Tail: Fievel Goes West,1991,release_year
+s6154,An American Tail: The Mystery of the Night Monster,1999,release_year
+s6155,An American Tail: The Treasures of Manhattan Island,2000,release_year
+s6164,Angel Eyes,2001,release_year
+s6165,Anger Management,2003,release_year
+s6189,As Good as It Gets,1997,release_year
+s6198,Auschwitz: Blueprints of Genocide,1994,release_year
+s6212,Bad Boys,1995,release_year
+s6213,Bad Boys II,2003,release_year
+s6221,Balto,1995,release_year
+s6222,Balto 2: Wolf Quest,2001,release_year
+s6230,Bangkok Hell,2002,release_year
+s6247,Barsaat,1995,release_year
+s6248,BASEketball,1998,release_year
+s6249,Basic Instinct,1992,release_year
+s6255,Bawarchi,1972,release_year
+s6256,Bazaar,1982,release_year
+s6261,Bean: The Ultimate Disaster Movie,1997,release_year
+s6267,Beavis and Butt-head Do America,1996,release_year
+s6268,Bebe's Kids,1992,release_year
+s6285,Benji's Very Own Christmas Story,1978,release_year
+s6300,Bhoot,2003,release_year
+s6302,Big Bad Beetleborgs,1997,release_year
+s6304,Big Daddy,1999,release_year
+s6306,Big Fat Liar,2002,release_year
+s6310,Biggie & Tupac,2002,release_year
+s6312,Billy Elliot,2000,release_year
+s6323,Black Hawk Down,2001,release_year
+s6338,Blow,2001,release_year
+s6344,Blue Streak,1999,release_year
+s6348,Bob Ross: Beauty Is Everywhere,1991,release_year
+s6351,Bobby,1973,release_year
+s6359,Bonnie and Clyde,1967,release_year
+s6360,Boom,2003,release_year
+s6396,Butterfield 8,1960,release_year
+s6415,Can't Hardly Wait,1998,release_year
+s6416,Candyman,1992,release_year
+s6424,Carrie,1976,release_year
+s6429,Casino Tycoon,1992,release_year
+s6430,Casino Tycoon 2,1992,release_year
+s6432,Cat on a Hot Tin Roof,1958,release_year
+s6438,Center Stage,2000,release_year
+s6441,Chal Mere Bhai,2000,release_year
+s6448,Charlie's Angels: Full Throttle,2003,release_year
+s6449,Charlotte's Web,1973,release_year
+s6451,Chasing Amy,1997,release_year
+s6457,Cheers,1992,release_year
+s6460,Chewin' the Fat,1999,release_year
+s6469,Child's Play,1988,release_year
+s6470,Chill with Bob Ross,1994,release_year
+s6474,Chitty Chitty Bang Bang,1968,release_year
+s6486,Chupke Chupke,1975,release_year
+s6489,City of God,2002,release_year
+s6494,Class of '61,1993,release_year
+s6497,Cleopatra Jones,1973,release_year
+s6515,Cold Case Files Classic,1999,release_year
+s6523,Company,2002,release_year
+s6534,Cool Hand Luke,1967,release_year
+s6544,"Crouching Tiger, Hidden Dragon",2000,release_year
+s6549,Dad,1989,release_year
+s6550,Dad's Army,1977,release_year
+s6551,Daddy Day Care,2003,release_year
+s6563,Dante's Peak,1997,release_year
+s6568,Darna Mana Hai,2003,release_year
+s6571,Daughters of the Dust,1991,release_year
+s6589,Deewangee,2002,release_year
+s6594,Denis Leary: No Cure For Cancer,1992,release_year
+s6610,Die Another Day,2002,release_year
+s6611,Dil Hai Tumhaara,2002,release_year
+s6615,Disciples Of The 36th Chamber,1985,release_year
+s6620,Doctor Zhivago,1965,release_year
+s6634,Donnie Brasco,1997,release_year
+s6637,Doubles Cause Troubles,1989,release_year
+s6640,Dr. Seuss' The Cat in the Hat,2003,release_year
+s6642,Dragonheart,1996,release_year
+s6644,Dragonheart: A New Beginning,2000,release_year
+s6655,Dum,2003,release_year
+s6656,Dumb and Dumberer: When Harry Met Lloyd,2003,release_year
+s6666,Eddie Murphy: Delirious,1983,release_year
+s6675,El Chavo,1979,release_year
+s6695,Encounter: The Killing,2002,release_year
+s6702,Enter the Dragon,1973,release_year
+s6704,Equilibrium,2002,release_year
+s6705,"Escape from the ""Liberty"" Cinema",1990,release_year
+s6706,Esperando La Carroza,1985,release_year
+s6712,Event Horizon,1997,release_year
+s6716,Evolution,2001,release_year
+s6720,Executive Decision,1996,release_year
+s6723,Exit Wounds,2001,release_year
+s6736,Fallen,1998,release_year
+s6744,Fear and Loathing in Las Vegas,1998,release_year
+s6747,Fiddler on the Roof,1971,release_year
+s6754,Final Destination,2000,release_year
+s6755,Final Destination 2,2003,release_year
+s6766,Five Elements Ninjas,1982,release_year
+s6772,Flying Guillotine 2,1978,release_year
+s6782,For the Love of Benji,1977,release_year
+s6785,Forbidden Planet,1956,release_year
+s6793,Four Weddings and a Funeral,1994,release_year
+s6796,Frasier,2003,release_year
+s6799,Free Willy,1993,release_year
+s6807,Friends,2003,release_year
+s6827,Gangs of New York,2002,release_year
+s6838,George of the Jungle 2,2003,release_year
+s6845,Ghayal,1990,release_year
+s6852,Ghulam-E-Musthafa,1997,release_year
+s6854,Gigi,1958,release_year
+s6865,Gol Maal,1979,release_year
+s6867,GoldenEye,1995,release_year
+s6881,GoodFellas,1990,release_year
+s6885,Gosford Park,2001,release_year
+s6887,Gothika,2003,release_year
+s6894,Grease,1978,release_year
+s6913,Hamara Dil Aapke Paas Hai,2000,release_year
+s6914,Hamburger Hill,1987,release_year
+s6937,Haseena Maan Jaayegi,1999,release_year
+s6948,Head On,1998,release_year
+s6950,Heartbreakers,2001,release_year
+s6961,Hera Pheri,1976,release_year
+s6963,Hero,1997,release_year
+s6971,Highway to Heaven,1988,release_year
+s7008,Hotel Pacific,1975,release_year
+s7014,How the Grinch Stole Christmas,2000,release_year
+s7016,How to Be a Player,1997,release_year
+s7019,How to Make an American Quilt,1995,release_year
+s7023,Hum Saath-Saath Hain,1999,release_year
+s7059,Immoral Tales,1974,release_year
+s7072,Indiana Jones and the Last Crusade,1989,release_year
+s7073,Indiana Jones and the Raiders of the Lost Ark,1981,release_year
+s7074,Indiana Jones and the Temple of Doom,1984,release_year
+s7090,Inuyasha the Movie - La spada del dominatore del mondo,2003,release_year
+s7091,InuYasha: The Movie 2: The Castle Beyond the Looking Glass,2002,release_year
+s7104,It Takes Two,1995,release_year
+s7114,Jackie Brown,1997,release_year
+s7122,Jay and Silent Bob Strike Back,2001,release_year
+s7123,Jealousy and medicine,1973,release_year
+s7131,Jimi Hendrix,1973,release_year
+s7134,Jis Desh Men Ganga Behti Hai,1960,release_year
+s7145,Judwaa,1997,release_year
+s7154,"Justice, My Foot!",1992,release_year
+s7157,K-19: The Widowmaker,2002,release_year
+s7161,Kaalia,1981,release_year
+s7171,Kate & Leopold,2001,release_year
+s7172,Katha,1982,release_year
+s7176,Ken Burns: The Civil War,1990,release_year
+s7178,Ken Burns: The West,1996,release_year
+s7184,Khalnayak,1993,release_year
+s7189,Khubsoorat,1980,release_year
+s7190,Khushi,2003,release_year
+s7194,Kicking and Screaming,1995,release_year
+s7198,Kill Bill: Vol. 1,2003,release_year
+s7204,Killer Klowns from Outer Space,1988,release_year
+s7211,Kingpin,1996,release_year
+s7214,Kiss the Girls,1997,release_year
+s7220,Know Your Enemy - Japan,1945,release_year
+s7225,Koshish,1972,release_year
+s7245,Kurt & Courtney,1998,release_year
+s7248,Kya Kehna,2000,release_year
+s7253,La Bamba,1987,release_year
+s7276,LeapFrog: Letter Factory,2003,release_year
+s7285,Legendary Weapons of China,1982,release_year
+s7295,Let There Be Light,1946,release_year
+s7304,Lifeline,1997,release_year
+s7306,Like Water for Chocolate,1992,release_year
+s7311,Listen Up! The Lives of Quincy Jones,1990,release_year
+s7312,Little Dragon Maiden,1983,release_year
+s7317,Little Nicky,2000,release_year
+s7327,"Lock, Stock and Two Smoking Barrels",1998,release_year
+s7331,Logan's Run,1976,release_year
+s7333,Lolita,1962,release_year
+s7336,"Look Out, Officer",1990,release_year
+s7348,Love on Delivery,1994,release_year
+s7358,Loving You,1995,release_year
+s7368,Mad Max,1979,release_year
+s7371,Mad Ron's Prevues from Hell,1987,release_year
+s7385,Mahjong Heroes,1981,release_year
+s7388,Maine Pyar Kiya,1989,release_year
+s7394,Mandi,1983,release_year
+s7400,Mansfield Park,1999,release_year
+s7411,Martial Arts of Shaolin,1986,release_year
+s7412,Martin Lawrence Live: Runteldat,2002,release_year
+s7420,Masoom,1983,release_year
+s7429,Maza Pati Karodpati,1988,release_year
+s7432,Mean Streets,1973,release_year
+s7434,Medium,1985,release_year
+s7440,Melvin Goes to Dinner,2003,release_year
+s7443,Men in Black,1997,release_year
+s7444,Men in Black II,2002,release_year
+s7456,Mighty Morphin Alien Rangers,1996,release_year
+s7482,Mona Lisa Smile,2003,release_year
+s7485,Money Talks,1997,release_year
+s7518,Mr. Deeds,2002,release_year
+s7520,Mr. Virgin,1984,release_year
+s7531,Mutiny on the Bounty,1962,release_year
+s7545,"My Schoolmate, the Barbarian",2001,release_year
+s7552,Mystery Science Theater 3000,1999,release_year
+s7558,Namak Halaal,1982,release_year
+s7563,National Lampoon's Loaded Weapon 1,1993,release_year
+s7576,Nazi Concentration Camps,1945,release_year
+s7589,Ninja Hattori,1981,release_year
+s7590,Ninja Turtles: The Next Mutation,1997,release_year
+s7621,Now and Then,1995,release_year
+s7638,Ocean's Eleven,1960,release_year
+s7652,On the Wrong Track,1983,release_year
+s7660,Once Upon a Time in the West,1968,release_year
+s7679,Opium and the Kung Fu Master,1984,release_year
+s7696,Paid in Full,2002,release_year
+s7698,Painted Faces,1988,release_year
+s7702,Panic Room,2002,release_year
+s7703,Papa the Great,2000,release_year
+s7707,Pardes,1997,release_year
+s7709,Paris Is Burning,1990,release_year
+s7711,Pasión de Gavilanes,2003,release_year
+s7712,Passenger 57,1992,release_year
+s7715,Patriot Games,1992,release_year
+s7722,Pee-wee's Playhouse,1990,release_year
+s7723,Pee-wee's Playhouse: Christmas Special,1988,release_year
+s7736,Philadelphia,1993,release_year
+s7744,Pioneers of African-American Cinema,1946,release_year
+s7745,Pitaah,2002,release_year
+s7746,"Pizza, birra, faso",1998,release_year
+s7752,Platoon,1986,release_year
+s7753,Playing for Time,1980,release_year
+s7756,Popeye,1980,release_year
+s7765,Power Rangers in Space,1998,release_year
+s7767,Power Rangers Lightspeed Rescue,2000,release_year
+s7768,Power Rangers Lost Galaxy,1999,release_year
+s7770,Power Rangers Ninja Storm,2003,release_year
+s7783,Power Rangers Time Force,2001,release_year
+s7784,Power Rangers Turbo,1997,release_year
+s7785,Power Rangers Wild Force,2002,release_year
+s7786,Power Rangers Zeo,1996,release_year
+s7791,Prelude to War,1942,release_year
+s7794,Primal Fear,1996,release_year
+s7795,Prince Charming,1984,release_year
+s7802,Pukar,2000,release_year
+s7803,Pulp Fiction,1994,release_year
+s7821,Raging Bull,1980,release_year
+s7825,Raja Hindustani,1996,release_year
+s7826,Rajnigandha,1974,release_year
+s7828,Ram Teri Ganga Maili,1985,release_year
+s7840,Rebel Without a Cause,1955,release_year
+s7845,Red Dawn,1984,release_year
+s7861,Return To The 36th Chamber,1980,release_year
+s7879,Robotech,1985,release_year
+s7880,Rocky,1976,release_year
+s7881,Rocky II,1979,release_year
+s7882,Rocky III,1982,release_year
+s7883,Rocky IV,1985,release_year
+s7884,Rocky V,1990,release_year
+s7895,Rosemary's Baby,1968,release_year
+s7896,Rounders,1998,release_year
+s7901,Rumble in the Bronx,1995,release_year
+s7904,Runaway Bride,1999,release_year
+s7907,Rurouni Kenshin,1998,release_year
+s7913,S.W.A.T.,2003,release_year
+s7914,Saath Saath,1982,release_year
+s7918,Sadma,1983,release_year
+s7931,San Pietro,1945,release_year
+s7933,Sangam,1964,release_year
+s7945,Satte Pe Satta,1982,release_year
+s7955,Scandal in Sorrento,1955,release_year
+s7956,Scary Movie,2000,release_year
+s7958,Schindler's List,1993,release_year
+s7959,School Daze,1988,release_year
+s7960,Scooby-Doo on Zombie Island,1998,release_year
+s7962,Scream 2,1997,release_year
+s7963,Scream 3,2000,release_year
+s7965,Searching for Bobby Fischer,1993,release_year
+s7990,"Sexo, Pudor y Lagrimas",1999,release_year
+s7994,Shaka Zulu,1986,release_year
+s7995,Shakti: The Power,2002,release_year
+s7997,Shararat,2002,release_year
+s7998,Shark Busters,2002,release_year
+s8005,Shiva,1990,release_year
+s8039,Sling Blade,1996,release_year
+s8040,Sliver,1993,release_year
+s8043,Small Soldiers,1998,release_year
+s8051,Solo Con Tu Pareja,1991,release_year
+s8056,Something's Gotta Give,2003,release_year
+s8064,Sparkle,1976,release_year
+s8075,Spy Kids,2001,release_year
+s8076,Spy Kids 2: The Island of Lost Dreams,2002,release_year
+s8077,Spy Kids 3: Game Over,2003,release_year
+s8104,Strictly Ballroom,1992,release_year
+s8106,Stripes,1981,release_year
+s8107,Striptease,1996,release_year
+s8111,Stuart Little 2,2002,release_year
+s8128,Superfly,1972,release_year
+s8131,Superstar,1999,release_year
+s8137,Swami,1977,release_year
+s8143,Sword Masters: Two Champions of Shaolin,1980,release_year
+s8145,Taal,1999,release_year
+s8149,Tales of the City (1993),1993,release_year
+s8152,Tarzan,1999,release_year
+s8160,Teenage Mutant Ninja Turtles II: The Secret of the Ooze,1991,release_year
+s8161,Teenage Mutant Ninja Turtles: The Movie,1990,release_year
+s8167,Terminator 3: Rise of the Machines,2003,release_year
+s8188,The American President,1995,release_year
+s8190,The Andy Griffith Show,1967,release_year
+s8197,The Art of War,2000,release_year
+s8204,The Bare-Footed Kid,1993,release_year
+s8206,The Battle of Midway,1942,release_year
+s8215,The Blue Planet: A Natural History of the Oceans,2001,release_year
+s8232,The Bund,1983,release_year
+s8238,The Car,1977,release_year
+s8250,The Cincinnati Kid,1965,release_year
+s8257,The Craft,1996,release_year
+s8260,The Crow,1994,release_year
+s8261,The Cruise,1970,release_year
+s8262,The Crying Game,1992,release_year
+s8267,The Dark Crystal,1982,release_year
+s8291,The Evil Dead,1981,release_year
+s8302,The First Wives Club,1996,release_year
+s8304,The Five Venoms,1978,release_year
+s8305,The Flintstones,1994,release_year
+s8306,The Flintstones in Viva Rock Vegas,2000,release_year
+s8307,The Flying Guillotine,1975,release_year
+s8318,The Gathering,2003,release_year
+s8333,The Great Gambler,1979,release_year
+s8362,The Indian in the Cupboard,1995,release_year
+s8384,The Last Days of Chez Nous,1992,release_year
+s8402,The Longest Yard,1974,release_year
+s8405,The Lord of the Rings: The Return of the King,2003,release_year
+s8406,The Lord of the Rings: The Two Towers,2002,release_year
+s8409,The lynx,1982,release_year
+s8410,The Mad Monk,1993,release_year
+s8414,The Mask of Zorro,1998,release_year
+s8415,The Matrix,1999,release_year
+s8416,The Matrix Reloaded,2003,release_year
+s8417,The Matrix Revolutions,2003,release_year
+s8420,The Memphis Belle: A Story of a Flying Fortress,1944,release_year
+s8434,The Naked Gun 2 1/2: The Smell of Fear,1991,release_year
+s8435,The Naked Gun: From the Files of Police Squad!,1988,release_year
+s8436,The Natural,1984,release_year
+s8437,The Negro Soldier,1944,release_year
+s8447,The Parole Officer,2001,release_year
+s8449,The Peacemaker,1997,release_year
+s8450,The Pelican Brief,1993,release_year
+s8474,The Rainmaker,1997,release_year
+s8487,The Ring,2002,release_year
+s8490,The River Wild,1994,release_year
+s8499,The Score,2001,release_year
+s8507,The Sign of Venus,1955,release_year
+s8515,The spiral,1978,release_year
+s8524,The Super Mario Bros. Super Show!,1989,release_year
+s8527,The Talented Mr. Ripley,1999,release_year
+s8528,The Texas Chainsaw Massacre,1974,release_year
+s8532,The Time Machine,2002,release_year
+s8536,The Trigger Effect,1996,release_year
+s8541,The Tuxedo,2002,release_year
+s8542,The Twilight Zone (Original Series),1963,release_year
+s8555,The Waterboy,1998,release_year
+s8565,The World Is Not Enough,1999,release_year
+s8570,The Young Vagabond,1985,release_year
+s8573,"Thelonious Monk: Straight, No Chaser",1988,release_year
+s8588,Thunderbolt,1947,release_year
+s8599,"To Wong Foo, Thanks for Everything! Julie Newmar",1995,release_year
+s8603,Tom and Jerry: The Magic Ring,2001,release_year
+s8604,Tomorrow Never Dies,1997,release_year
+s8608,Tortilla Soup,2001,release_year
+s8615,Trainspotting,1996,release_year
+s8622,Tremors,1990,release_year
+s8623,Tremors 2: Aftershocks,1995,release_year
+s8624,Tremors 3: Back to Perfection,2001,release_year
+s8629,"Trikal (Past, Present, Future)",1985,release_year
+s8630,Trimurti,1995,release_year
+s8636,True Grit,1969,release_year
+s8641,Tunisian Victory,1944,release_year
+s8645,Twin Peaks,1990,release_year
+s8661,Undercover: How to Operate Behind Enemy Lines,1943,release_year
+s8670,V.R. Troopers,1995,release_year
+s8710,Weather forecast,1983,release_year
+s8718,Westerplatte Resists,1967,release_year
+s8723,What Lies Beneath,2000,release_year
+s8726,What's Up With Love?,2002,release_year
+s8730,Where the Money Is,2000,release_year
+s8736,Who's That Knocking at My Door?,1967,release_year
+s8740,Why We Fight: The Battle of Russia,1943,release_year
+s8743,Wild Wild West,1999,release_year
+s8746,Willy Wonka & the Chocolate Factory,1971,release_year
+s8749,Winter of Our Dreams,1981,release_year
+s8764,WWII: Report from the Aleutians,1943,release_year
+s8765,Wyatt Earp,1994,release_year
+s8767,XXx,2002,release_year
+s8769,Y Tu Mamá También,2001,release_year
+s8771,Yaadein,2001,release_year
+s8793,Young Tiger,1973,release_year

@@ -1,0 +1,13 @@
+column,data_type,missing_values,unique_values
+show_id,object,0,8807
+type,object,0,2
+title,object,0,8807
+director,object,2634,4528
+cast,object,825,7692
+country,object,831,748
+date_added,object,10,1767
+release_year,int64,0,74
+rating,object,4,17
+duration,object,3,220
+listed_in,object,0,514
+description,object,0,8775
